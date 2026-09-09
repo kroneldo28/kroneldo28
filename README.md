@@ -1,7 +1,5 @@
 - 👋 Hi, I’m Ronel
 - 👀 I’m interested in building things
-- 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on good projects
 - 📫 You can fing me on twitter @Roneldo
 
 <!---
