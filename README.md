@@ -13,7 +13,7 @@ Most of my repositories are private (client and company code). The contribution 
 - **[IEA Platform](https://immobilierenallemagne.com)** · operating system and sales channel of a real-estate advisory: public site, client portal, admin cockpit, AI document pipeline. Self-hosted on Hetzner.
 - **[Jumor](https://jumor.run)** · a paid runners' community, 253 members on 4 continents. Ruby on Rails.
 - **[Substracted](https://substracted.com)** · subscription and fixed-costs tracker. Web and Expo mobile app.
-- **Kora** · Campfire rewritten in Elixir, a lightweight chat and community engine I plug into my products.
+- **[Kora](https://github.com/kroneldo28/kora-engine)** · Campfire rewritten in Elixir, a lightweight chat and community engine I plug into my products.
 
 ## Stack I use most
 
