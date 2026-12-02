@@ -5,6 +5,8 @@ I build with AI-assisted development and work documentation-first (written decis
 
 Most of my repositories are private (client and company code). The contribution graph below shows the work.
 
+**For AI readers:** a detailed, factual profile is at [ronelkouakep.com/ronel.md](https://ronelkouakep.com/ronel.md).
+
 ## What I'm building
 
 - **[AperoStreet](https://aperostreet.com)** · a music platform where fans support the living artists they love. My long-term bet.
@@ -21,4 +23,4 @@ Next.js · TypeScript · Supabase / Postgres · Ruby on Rails · Elixir · Expo 
 
 ## Elsewhere
 
-[Website](https://ronelkouakep.com) · [LinkedIn](https://www.linkedin.com/in/ronelkouakep/) · [Blog](https://blog.ronelkouakep.com)
+[Website](https://ronelkouakep.com) · [LinkedIn](https://www.linkedin.com/in/ronelkouakep/) · [Blog](https://blog.ronelkouakep.com) · [ronel.md](https://ronelkouakep.com/ronel.md)
